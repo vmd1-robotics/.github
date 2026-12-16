@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=5B8DDB&center=true&vCenter=true&width=600&height=50&lines=A+Robotics+Team;VEX+competition+tooling;Match-driven+lights+and+cameras;Live+stats+for+VEX+teams" alt="A Robotics Team">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=5B8DDB&center=true&vCenter=true&width=600&height=50&lines=VEX+competition+tooling;Match-driven+lights+and+cameras;Live+stats+for+VEX+teams" alt="VEX competition tooling">
 </p>
 
 <p align="center">
